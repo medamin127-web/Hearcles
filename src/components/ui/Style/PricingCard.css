@@ -1,0 +1,78 @@
+.pricing-card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  padding: 2rem;
+}
+
+.pricing-card {
+  width: 320px;
+  border-radius: 12px;
+  box-shadow:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e7eb;
+}
+
+.pricing-card-header {
+  text-align: center;
+  padding: 1.5rem 1.5rem 0;
+}
+
+.pricing-card-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.pricing-card-price {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1035bb;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-card-price-suffix {
+  font-size: 0.875rem;
+  font-weight: normal;
+  color: #1035bb;
+}
+
+.pricing-card-description {
+  text-align: center;
+  color: #0e0e0e;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  margin: 0 0 1.5rem;
+}
+
+.pricing-card-features {
+  margin-bottom: 1.5rem;
+}
+
+.pricing-card-feature {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+  color: #0e0e0e;
+}
+
+.pricing-card-feature-icon {
+  color: #000000;
+  margin-right: 0.75rem;
+  font-size: 1rem;
+}
+
+.pricing-card-button {
+  width: 100% !important;
+  background-color: #000 !important;
+  border: none !important;
+  border-radius: 25px !important;
+  padding: 0.75rem 1rem !important;
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+}

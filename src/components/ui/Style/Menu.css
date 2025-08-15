@@ -1,0 +1,20 @@
+.menu-bar {
+  display: flex;
+  gap: 2.9rem;
+  align-items: center;
+  padding: 12px 20px;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 5px;
+  background: #f7f7f8;
+  box-sizing: border-box;
+}
+
+/* Optional: center items when wrapped */
+@media (max-width: 768px) {
+  .menu-bar {
+    justify-content: center;
+    gap: 2rem; /* Reduce gap on smaller screens */
+  }
+}

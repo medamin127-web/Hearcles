@@ -1,0 +1,744 @@
+/* Main container */
+.product-table-container {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Search and Filter Bar */
+.search-filter-bar {
+  display: flex;
+  align-items: center;
+  padding: 12px 1px;
+  background: white;
+  gap: 8px;
+}
+
+.search-section {
+  flex: 1;
+  max-width: 320px;
+}
+
+.search-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 36px 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #374151;
+  background: white;
+  outline: none;
+  transition: border-color 0.2s ease;
+  height: 36px;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  font-size: 14px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.filter-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: white;
+  color: #374151;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: 36px;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.filter-btn:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.filter-btn .pi-filter {
+  font-size: 12px;
+}
+
+.dropdown-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.filter-dropdown {
+  min-width: 100px;
+  border-radius: 6px !important;
+  height: 36px;
+}
+
+.categories-dropdown {
+  min-width: 90px;
+}
+
+.price-dropdown {
+  min-width: 140px;
+}
+
+.sponsored-dropdown {
+  min-width: 160px;
+}
+
+.filter-dropdown .p-dropdown-trigger {
+  display: none !important;
+}
+
+.filter-dropdown .p-dropdown-label {
+  padding: 8px 12px;
+  font-size: 11px;
+  color: #3b82f6;
+  border-radius: 6px;
+  background-color: #eff6ff;
+  height: 36px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.dropdown-container .dropdown-arrow {
+  position: absolute;
+  right: 5px;
+  font-size: 9px;
+  color: #3b82f6;
+  pointer-events: none;
+  transition: transform 0.2s ease;
+}
+
+.dropdown-container .dropdown-arrow.rotated {
+  transform: rotate(180deg);
+}
+
+/* Custom Price Dropdown */
+.price-dropdown-container {
+  position: relative;
+}
+
+.price-dropdown-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 140px;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #eff6ff;
+  color: #3b82f6;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: 36px;
+  box-sizing: border-box;
+}
+
+.price-dropdown-btn:hover {
+  background: #dbeafe;
+}
+
+.price-dropdown-btn .dropdown-arrow {
+  position: static;
+  margin-left: 6px;
+  color: #3b82f6;
+  pointer-events: auto;
+  font-size: 9px;
+}
+
+.price-dropdown-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 15px;
+  min-width: 220px;
+}
+
+.price-inputs-header {
+  display: flex;
+  margin-bottom: 6px;
+  gap: 52px;
+}
+
+.price-min-label,
+.price-max-label {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.price-inputs-container {
+  display: flex;
+  gap: 8px;
+}
+
+.price-input-group {
+  position: relative;
+  flex: 1;
+}
+
+.price-input {
+  width: 100%;
+  padding: 6px 20px 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #374151;
+  outline: none;
+  transition: border-color 0.2s ease;
+  height: 28px;
+  box-sizing: border-box;
+}
+
+.price-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.price-input::placeholder {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.currency-symbol {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: #6b7280;
+  pointer-events: none;
+}
+
+/* Header section */
+.table-header {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-menu-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.header-menu-button {
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  padding: 6px 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  transition: all 0.2s ease;
+}
+
+.header-menu-button:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.header-menu-button .pi-ellipsis-v {
+  font-size: 12px;
+  color: #6b7280;
+  transform: rotate(90deg);
+}
+
+.header-stats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #f7f7f8;
+  padding: 10px 9px;
+  border-radius: 6px;
+}
+
+.header-label {
+  font-size: 12px;
+  color: #141414;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.header-value {
+  font-size: 12px;
+  color: #111827;
+  font-weight: 400;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+/* Header dropdown menu styling */
+.header-dropdown-menu {
+  margin-top: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px -6px rgba(0, 0, 0, 0.15);
+  min-width: 280px;
+  background: white;
+}
+
+.header-dropdown-menu .p-menu-list {
+  padding: 8px;
+}
+
+.header-dropdown-menu .p-menuitem {
+  margin-bottom: 2px;
+}
+
+.header-dropdown-menu .p-menuitem:last-child {
+  margin-bottom: 0;
+}
+
+.header-dropdown-menu .p-menuitem-link {
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #374151;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.header-dropdown-menu .p-menuitem-link:hover {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+.add-article-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  height: 36px;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.add-article-btn:hover {
+  background: #2563eb;
+}
+
+.add-article-btn .pi-plus {
+  font-size: 11px;
+}
+
+/* DataTable base styling */
+.product-data-table {
+  font-size: 13px;
+}
+
+/* Remove striped rows and set uniform background */
+.product-data-table .p-datatable-tbody > tr {
+  background-color: white !important;
+}
+
+/* Table headers */
+.product-data-table .p-datatable-thead > tr > th {
+  background-color: #f8f9fa !important;
+  color: #6b7280;
+  font-weight: 400;
+  font-size: 11px;
+  padding: 10px 8px;
+  border-bottom: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.product-data-table .p-datatable-thead > tr > th:last-child {
+  border-right: none;
+}
+
+/* Table cells */
+.product-data-table .p-datatable-tbody > tr > td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #e5e7eb;
+  border-right: 1px solid #e5e7eb;
+  font-size: 11px;
+  color: #374151;
+  vertical-align: middle;
+}
+
+.product-data-table .p-datatable-tbody > tr > td:last-child {
+  border-right: none;
+}
+
+/* Remove outer borders */
+.product-data-table .p-datatable-table {
+  border: 1px solid #e5e7eb;
+}
+
+/* Product image styling */
+.product-image {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+/* Dropdown styling */
+.table-dropdown {
+  font-size: 12px;
+  height: 28px;
+}
+
+.table-dropdown .p-dropdown-label {
+  padding: 4px 6px;
+  font-size: 12px;
+  color: #374151;
+}
+
+.table-dropdown .p-dropdown-trigger {
+  width: 20px;
+  border-left: 1px solid #d1d5db;
+}
+
+.table-dropdown .p-dropdown-trigger-icon {
+  font-size: 10px;
+  color: #6b7280;
+}
+
+/* Dropdown panel styling */
+.p-dropdown-panel {
+  border-radius: 8px !important;
+  box-shadow: 0 6px 20px -6px rgba(0, 0, 0, 0.15) !important;
+  border: 1px solid #e5e7eb !important;
+  margin-top: 4px !important;
+}
+
+.p-dropdown-items-wrapper {
+  max-height: 400px !important;
+  border-radius: 8px;
+}
+
+.p-dropdown-panel .p-dropdown-items {
+  padding: 6px !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item {
+  font-size: 12px;
+  padding: 10px 14px !important;
+  border-radius: 6px !important;
+  margin-bottom: 2px !important;
+  transition: all 0.15s ease !important;
+  min-height: 36px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item:hover {
+  background-color: #f3f4f6 !important;
+}
+
+/* Price cell styling */
+.price-cell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.price-text {
+  color: #374151;
+}
+
+.edit-icon {
+  font-size: 11px;
+  color: #9ca3af;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.price-cell:hover .edit-icon {
+  opacity: 1;
+}
+
+.edit-icon:hover {
+  color: #6b7280;
+}
+
+/* Boost offer styling */
+.boost-offer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.boost-text {
+  font-size: 11px;
+  text-decoration: underline;
+}
+
+.boost-icon {
+  font-size: 11px;
+}
+
+.boosted-percentage {
+  font-weight: 500;
+  font-size: 11px;
+}
+
+/* Checkbox styling */
+.product-data-table .p-checkbox .p-checkbox-box {
+  width: 14px;
+  height: 14px;
+  border-color: #d1d5db;
+}
+
+.product-data-table .p-checkbox .p-checkbox-box.p-highlight {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.product-data-table .p-checkbox .p-checkbox-box .p-checkbox-icon {
+  font-size: 8px;
+}
+
+/* Footer styling */
+.table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background-color: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+.table-info {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+/* Custom Pagination Styling - Updated to match Figma */
+.custom-pagination {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-button {
+  min-width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  color: #6b7280;
+  border: 1px solid #d1d5db;
+  background: white;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover:not(:disabled) {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.nav-button:disabled {
+  color: #d1d5db;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.page-selector-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 8px;
+}
+
+.page-label {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.page-dropdown {
+  position: relative;
+}
+
+.page-dropdown-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 50px;
+  padding: 4px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: white;
+  color: #374151;
+  font-size: 12px;
+  cursor: pointer;
+  height: 28px;
+  box-sizing: border-box;
+  gap: 4px;
+}
+
+.page-dropdown-button:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.page-dropdown-button .dropdown-arrow {
+  font-size: 10px;
+  color: #6b7280;
+  transition: transform 0.2s ease;
+}
+
+.page-dropdown-button.open .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+.page-dropdown-panel {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  margin-bottom: 4px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.page-dropdown-item {
+  padding: 8px 12px;
+  font-size: 12px;
+  color: #374151;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.page-dropdown-item:hover {
+  background-color: #f3f4f6;
+}
+
+.page-dropdown-item.selected {
+  background-color: #eff6ff;
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+/* Text alignment for numeric columns */
+.product-data-table .p-datatable-tbody > tr > td:nth-child(6),
+.product-data-table .p-datatable-tbody > tr > td:nth-child(7),
+.product-data-table .p-datatable-tbody > tr > td:nth-child(8),
+.product-data-table .p-datatable-tbody > tr > td:nth-child(10) {
+  text-align: center;
+}
+
+.product-data-table .p-datatable-thead > tr > th:nth-child(6),
+.product-data-table .p-datatable-thead > tr > th:nth-child(7),
+.product-data-table .p-datatable-thead > tr > th:nth-child(8),
+.product-data-table .p-datatable-thead > tr > th:nth-child(10) {
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .product-data-table {
+    font-size: 11px;
+  }
+
+  .product-image {
+    width: 35px;
+    height: 35px;
+  }
+
+  .table-footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .search-filter-bar {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .filter-section {
+    gap: 6px;
+  }
+}

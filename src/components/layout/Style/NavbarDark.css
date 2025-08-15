@@ -1,0 +1,209 @@
+.navbar-dark-container {
+  width: 100%;
+  position: fixed; /* Stays at top regardless of scroll */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.navbar-dark {
+  width: 100%;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border: none;
+  padding: 0.6rem 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+
+.brand-text {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar-search {
+  flex: 3 !important;
+  max-width: none !important;
+  margin: 0 2rem !important;
+  width: 100% !important;
+}
+
+.navbar-dark .p-toolbar-group-center {
+  flex: 3 !important;
+  max-width: none !important;
+  width: 100% !important;
+}
+.search-input {
+  width: 100%;
+  background: #ffffff; /* Changed to white background */
+  border: 1px solid #e0e0e0; /* Light gray border */
+  border-radius: 25px;
+  padding: 0.4rem 2rem 0.4rem 2.5rem;
+  font-size: 0.85rem;
+  color: #333333; /* Dark text color */
+}
+
+.search-input::placeholder {
+  color: #888888; /* Dark gray placeholder */
+  font-style: normal; /* Remove italic */
+}
+
+.search-input:focus {
+  background: #ffffff; /* Keep white on focus */
+  border-color: #007bff; /* Blue border on focus (optional) */
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25); /* Blue shadow on focus */
+  outline: none;
+}
+
+.p-input-icon-right > i {
+  color: #888888; /* Dark gray search icon */
+  right: 1rem;
+}
+.search-input:hover {
+  border-color: #cccccc;
+}
+.p-input-icon-right {
+  width: 80%;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.flag-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.flag-container:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.flag-icon {
+  width: 24px;
+  height: 18px;
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.flag-dropdown {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.8rem;
+}
+
+.navbar-icon-btn {
+  position: relative;
+  color: rgba(255, 255, 255, 0.8) !important;
+  border: none !important;
+  background: transparent !important;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50% !important;
+  transition: all 0.2s ease;
+}
+
+.navbar-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+.navbar-icon-btn:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.2) !important;
+}
+
+.navbar-icon-btn .pi {
+  font-size: 1rem;
+}
+
+.notification-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar-dark {
+    padding: 0.5rem 1rem;
+  }
+
+  .navbar-search {
+    margin: 0 1rem;
+    max-width: none;
+  }
+
+  .search-input {
+    padding: 0.6rem 2rem 0.6rem 0.8rem;
+  }
+
+  .brand-text {
+    font-size: 1.1rem;
+  }
+
+  .navbar-actions {
+    gap: 0.25rem;
+  }
+
+  .navbar-icon-btn {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-search {
+    display: none;
+  }
+
+  .brand-text {
+    font-size: 1rem;
+  }
+}
+
+/* Language Menu Styles */
+.language-menu {
+  background: #2d2d2d !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5) !important;
+}
+
+.language-menu .p-menuitem-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  padding: 0.75rem 1rem !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.75rem !important;
+}
+
+.language-menu .p-menuitem-link:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+}
+
+.menu-flag-icon {
+  width: 20px;
+  height: 15px;
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
